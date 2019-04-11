@@ -1,0 +1,13 @@
+Welcome to the college_project wiki!
+User Data
+- Username
+- Password
+- Location
+- List of colleges
+- Current deadlines
+- Future deadlines
+- High school information
+
+College Data
+High school Data
+Dates and deadlines
